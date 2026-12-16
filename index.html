@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dictor-FA - نرم‌افزار تبدیل گفتار به متن فارسی آفلاین برای ویندوز">
+    <title>Dictor-FA - تبدیل گفتار به متن فارسی آفلاین</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/dictor.ico" type="image/x-icon">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="assets/dictor.ico" alt="Dictor-FA" class="logo-img">
+                    <span id="logo-text">Dictor-FA</span>
+                </div>
+                <nav class="nav">
+                    <a href="#features" id="nav-features">ویژگی‌ها</a>
+                    <a href="#how" id="nav-how">نحوه کار</a>
+                    <a href="#screenshots" id="nav-screenshots">تصاویر</a>
+                    <a href="#video" id="nav-video">ویدیو</a>
+                    <a href="#download" id="nav-download">دانلود</a>
+                    <a href="#creator" id="nav-creator">سازنده</a>
+                </nav>
+                <div class="header-actions">
+                    <div class="lang-switcher">
+                        <button class="lang-btn active" data-lang="fa">فارسی</button>
+                        <button class="lang-btn" data-lang="en">English</button>
+                    </div>
+                    <button class="theme-btn" id="theme-toggle" aria-label="تغییر حالت">
+                        <i data-lucide="sun" id="theme-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-text">
+                        <h1 id="hero-title">تبدیل گفتار به متن فارسی آفلاین</h1>
+                        <p class="hero-subtitle" id="hero-subtitle">نرم‌افزار سبک و سریع برای ویندوز</p>
+                        <p class="hero-desc" id="hero-desc">
+                            با نگه داشتن کلید Ctrl راست، گفتار خود را به متن تبدیل کرده و بلافاصله در هر برنامه‌ای جایگذاری کنید. کاملا آفلاین، بدون نیاز به اینترنت، سرور یا GPU.
+                        </p>
+                        <div class="hero-cta">
+                            <a href="https://github.com/Nassami1/dictor-fa/releases/latest/download/dictor-fa-setup-0.3.1.exe" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="download"></i>
+                                <span id="btn-download">دانلود نرم‌افزار</span>
+                            </a>
+                            <a href="https://github.com/Nassami1/dictor-fa" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="github"></i>
+                                <span id="btn-github">گیتهاب</span>
+                            </a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <span class="stat-value">~36MB</span>
+                                <span class="stat-label" id="stat-size">حجم</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">60M</span>
+                                <span class="stat-label" id="stat-params">پارامتر</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">Win 10/11</span>
+                                <span class="stat-label" id="stat-platform">پلتفرم</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-video">
+                        <video controls poster="poster-hq.png" preload="metadata">
+                            <source src="dictor-fa.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section intro" id="intro">
+            <div class="container">
+                <h2 class="section-title" id="intro-title">Dictor-FA چیست؟</h2>
+                <div class="intro-content">
+                    <p id="intro-p1">
+                        <strong>Dictor-FA</strong> یک نرم‌افزار <strong>تبدیل گفتار به متن</strong> کاملا آفلاین برای ویندوز است که به صورت اختصاصی برای زبان فارسی و انگلیسی طراحی شده است.
+                    </p>
+                    <p id="intro-p2">
+                        این نرم‌افزار از مدل <strong>tinyasr</strong> با معماری Zipformer2 و ۶۰ میلیون پارامتر استفاده می‌کند که به صورت کامل در فایل اجرایی embed شده است.
+                    </p>
+                    <p id="intro-p3">
+                        با Dictor-FA می‌توانید در هر برنامه‌ای مانند Notepad، Telegram، مرورگرها و غیره، با نگه داشتن یک کلید، گفتار خود را به متن تبدیل کرده و بلافاصله آن را جایگذاری کنید.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section features" id="features">
+            <div class="container">
+                <h2 class="section-title" id="features-title">ویژگی‌های اصلی</h2>
+                <div class="features-grid">
+                    <div class="feature">
+                        <i data-lucide="mic"></i>
+                        <h3 id="f1-title">دیکته آفلاین</h3>
+                        <p id="f1-desc">تبدیل گفتار فارسی و انگلیسی به متن بدون اینترنت</p>
+                    </div>
+                    <div class="feature">
+                        <i data-lucide="keyboard"></i>
+                        <h3 id="f2-title">دیکته جهانی</h3>
+                        <p id="f2-desc">نگه داشتن Ctrl راست در هر برنامه‌ای</p>
+                    </div>
+                    <div class="feature">
+                        <i data-lucide="target"></i>
+                        <h3 id="f3-title">حالت بدون دست</h3>
+                        <p id="f3-desc">دوبار کلیک Ctrl چپ برای دیکته بدون دست</p>
+                    </div>
+                    <div class="feature">
+                        <i data-lucide="message-square"></i>
+                        <h3 id="f4-title">جعبه دیکته</h3>
+                        <p id="f4-desc">دیکته بدون نیاز به کلیدهای میانبر</p>
+                    </div>
+                    <div class="feature">
+                        <i data-lucide="floating"></i>
+                        <h3 id="f5-title">کپسول شناور</h3>
+                        <p id="f5-desc">نمایش زنده موج صوتی و متن جزئی</p>
+                    </div>
+                    <div class="feature">
+                        <i data-lucide="clipboard"></i>
+                        <h3 id="f6-title">جایگذاری ایمن</h3>
+                        <p id="f6-desc">بازیابی خودکار کلیپ‌بورد</p>
+                    </div>
+                    <div class="feature">
+                        <i data-lucide="file-audio"></i>
+                        <h3 id="f7-title">تبدیل فایل صوتی</h3>
+                        <p id="f7-desc">پشتیبانی از WAV, MP3, M4A و...</p>
+                    </div>
+                    <div class="feature">
+                        <i data-lucide="zap"></i>
+                        <h3 id="f8-title">مصرف کم</h3>
+                        <p id="f8-desc">بهینه برای سیستم‌های ضعیف</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section how" id="how">
+            <div class="container">
+                <h2 class="section-title" id="how-title">نحوه کار</h2>
+                <div class="steps">
+                    <div class="step">
+                        <i data-lucide="download"></i>
+                        <div class="step-text">
+                            <h3 id="s1-title">دانلود و نصب</h3>
+                            <p id="s1-desc">فایل نصب را دانلود و اجرا کنید</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <i data-lucide="play-circle"></i>
+                        <div class="step-text">
+                            <h3 id="s2-title">اجرای نرم‌افزار</h3>
+                            <p id="s2-desc">نرم‌افزار را از منوی Start اجرا کنید</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <i data-lucide="mic"></i>
+                        <div class="step-text">
+                            <h3 id="s3-title">شروع دیکته</h3>
+                            <p id="s3-desc">Ctrl راست را نگه دارید و صحبت کنید</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <i data-lucide="settings"></i>
+                        <div class="step-text">
+                            <h3 id="s4-title">تنظیمات</h3>
+                            <p id="s4-desc">از طریق سینی سیستم تنظیمات را تغییر دهید</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section screenshots" id="screenshots">
+            <div class="container">
+                <h2 class="section-title" id="screenshots-title">تصاویر نرم‌افزار</h2>
+                <div class="screenshots-grid">
+                    <div class="screenshot">
+                        <img src="assets/dictor-app-preview.png" alt="رابط کاربری" onerror="this.parentNode.style.display='none'">
+                        <span id="screenshot-1">رابط کاربری اصلی</span>
+                    </div>
+                    <div class="screenshot">
+                        <img src="assets/dictor-settings.png" alt="تنظیمات" onerror="this.parentNode.style.display='none'">
+                        <span id="screenshot-2">تنظیمات</span>
+                    </div>
+                    <div class="screenshot">
+                        <img src="assets/dictor-floating.png" alt="کپسول شناور" onerror="this.parentNode.style.display='none'">
+                        <span id="screenshot-3">کپسول شناور</span>
+                    </div>
+                    <div class="screenshot">
+                        <img src="assets/comparison.png" alt="مقایسه" onerror="this.parentNode.style.display='none'">
+                        <span id="screenshot-4">مقایسه</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section download" id="download">
+            <div class="container">
+                <h2 class="section-title" id="download-title">دانلود</h2>
+                <div class="download-grid">
+                    <div class="download-card">
+                        <i data-lucide="package"></i>
+                        <h3 id="d1-title">نصب کننده</h3>
+                        <p id="d1-desc">نصب آسان، بدون نیاز به ادمین</p>
+                        <a href="https://github.com/Nassami1/dictor-fa/releases/latest/download/dictor-fa-setup-0.3.1.exe" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                            <i data-lucide="download"></i>
+                            <span id="d1-btn">دانلود نصب کننده</span>
+                        </a>
+                    </div>
+                    <div class="download-card">
+                        <i data-lucide="file"></i>
+                        <h3 id="d2-title">نسخه قابل حمل</h3>
+                        <p id="d2-desc">فایل اجرایی واحد، بدون نصب</p>
+                        <a href="https://github.com/Nassami1/dictor-fa/releases/latest/download/dictor-fa.exe" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                            <i data-lucide="download"></i>
+                            <span id="d2-btn">دانلود نسخه قابل حمل</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="links">
+                    <a href="https://github.com/Nassami1/dictor-fa" class="link" target="_blank" rel="noopener noreferrer">
+                        <i data-lucide="github"></i>
+                        <span id="link-github">گیتهاب</span>
+                    </a>
+                    <a href="https://github.com/Nassami1/dictor-fa/releases" class="link" target="_blank" rel="noopener noreferrer">
+                        <i data-lucide="layers"></i>
+                        <span id="link-releases">تمام نسخه‌ها</span>
+                    </a>
+                    <a href="https://github.com/Nassami1/dictor-fa/blob/master/LICENSE" class="link" target="_blank" rel="noopener noreferrer">
+                        <i data-lucide="file-text"></i>
+                        <span id="link-license">مجوز</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section creator" id="creator">
+            <div class="container">
+                <h2 class="section-title" id="creator-title">سازنده</h2>
+                <div class="creator-content">
+                    <p id="creator-desc">Dictor-FA توسط حسن صمیمی (Nassami) توسعه یافته است.</p>
+                    <div class="social-links">
+                        <a href="https://x.com/hassan_samimi" class="social" aria-label="Twitter/X" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/twitter-icon.svg" alt="Twitter" class="social-icon">
+                        </a>
+                        <a href="https://github.com/Nassami1?tab=repositories" class="social" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/github-icon.svg" alt="GitHub" class="social-icon">
+                        </a>
+                        <a href="https://www.linkedin.com/in/hassan-samimi/" class="social" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/linkedin-icon.svg" alt="LinkedIn" class="social-icon">
+                        </a>
+                    </div>
+                    <a href="https://github.com/Nassami1" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                        <i data-lucide="user"></i>
+                        <span id="creator-btn">صفحه سازنده</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/dictor.ico" alt="Dictor-FA" class="footer-logo">
+                    <span id="footer-title">Dictor-FA</span>
+                    <p id="footer-desc">تبدیل گفتار به متن فارسی آفلاین</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#features" id="footer-features">ویژگی‌ها</a>
+                    <a href="#download" id="footer-download">دانلود</a>
+                    <a href="https://github.com/Nassami1/dictor-fa" id="footer-github" target="_blank" rel="noopener noreferrer">گیتهاب</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="lang-switcher footer-lang">
+                    <button class="lang-btn" data-lang="fa">فارسی</button>
+                    <button class="lang-btn active" data-lang="en">English</button>
+                </div>
+                <p id="copyright">© 2024 Dictor-FA. GPL-3.0-or-later</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" aria-label="بالا">
+        <i data-lucide="chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
